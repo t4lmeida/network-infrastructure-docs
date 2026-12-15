@@ -1,0 +1,5 @@
+Equip. Origem;Porta Origem;Equip. Destino;Porta Destino;Função / Descrição;Setor;
+Roteador Exemplo;Eth1;SW-EXEMPLO-1;1;Uplink;Setor A;
+Servidor Exemplo;Eth1;SW-EXEMPLO-1;2;Uplink;Setor A;
+SW-EXEMPLO-2;24;SW-EXEMPLO-1;24;Uplink;Setor B;
+SW-EXEMPLO-3;16;SW-EXEMPLO-1;23;Uplink;Setor C;

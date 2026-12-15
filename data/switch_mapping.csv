@@ -1,0 +1,5 @@
+ID;Dispositivo Origem;Porta;Dispositivo Destino;Porta;Sala;Tomada;Setor
+EXEMPLO-01;SW-EXEMPLO-1;1;PP-EXEMPLO-1;1;Sala Exemplo 1;1;Setor A
+EXEMPLO-02;SW-EXEMPLO-1;2;PP-EXEMPLO-1;2;Sala Exemplo 1;2;Setor A
+EXEMPLO-03;SW-EXEMPLO-1;3;PP-EXEMPLO-1;3;Sala Exemplo 2;1;Setor B
+EXEMPLO-04;SW-EXEMPLO-2;1;PP-EXEMPLO-2;1;Sala Exemplo 3;1;Setor C

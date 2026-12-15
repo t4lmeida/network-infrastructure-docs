@@ -1,0 +1,5 @@
+Patch Panel;Porta;id;Origem;Porta_Origem;Destino;Porta Destino;Teste;Gigabit
+PP-EXEMPLO-1;1;EXEMPLO-01;SW-EXEMPLO-1;1;Setor A;1;OK;Sim
+PP-EXEMPLO-1;2;EXEMPLO-02;SW-EXEMPLO-1;2;Setor B;2;OK;Sim
+PP-EXEMPLO-1;3;EXEMPLO-03;SW-EXEMPLO-1;3;Setor C;3;OK;Nao
+PP-EXEMPLO-2;1;EXEMPLO-04;SW-EXEMPLO-2;1;Setor D;1;OK;Sim
